@@ -1,8 +1,8 @@
 from fastapi import FastAPI
 
-app = FastAPI(title="Product API")
+app = FastAPI(title="Monster API")
 
 
 @app.get("/")
 def home():
-    return {"message": "API funcionando"}
+    return {"message": "Welcome to Monster API"}
